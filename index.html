@@ -6,6 +6,9 @@
     <title>Ian Greene - Software & Cloud Engineer</title>
     <!-- Prefer the www hostname (CloudFront redirects apex -> www anyway) -->
     <link rel="canonical" href="https://www.greenewebdev.net/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
@@ -18,6 +21,7 @@
                 <ul class="nav-menu">
                     <li><a href="#about">About</a></li>
                     <li><a href="#projects">Projects</a></li>
+                    <li><a href="/woodworking.html">Woodworking</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
             </div>
@@ -31,8 +35,8 @@
                     <h1>Hi, I'm <span class="highlight">Ian Greene</span></h1>
                     <h2 class="subtitle">Software & Cloud Engineer</h2>
                     <p class="hero-description">
-                        Professional chef turned I.T. professional with expertise in web development, 
-                        cloud architecture, and full-stack solutions. AWS Certified Solutions Architect 
+                        Professional chef turned I.T. professional with expertise in web development,
+                        cloud architecture, and full-stack solutions. AWS Certified Solutions Architect
                         passionate about building scalable applications.
                     </p>
                     <div class="hero-buttons">
@@ -49,17 +53,17 @@
                 <div class="about-content">
                     <div class="about-text">
                         <p>
-                            I bring a unique perspective to software development, having transitioned from a 
-                            professional culinary career to I.T. My background in the fast-paced, detail-oriented 
-                            world of professional kitchens has given me exceptional problem-solving skills, 
+                            I bring a unique perspective to software development, having transitioned from a
+                            professional culinary career to I.T. My background in the fast-paced, detail-oriented
+                            world of professional kitchens has given me exceptional problem-solving skills,
                             attention to detail, and ability to work under pressure.
                         </p>
                         <p>
-                            With an Associate's Degree in Culinary Arts and AWS Solutions Architect certification, 
+                            With an Associate's Degree in Culinary Arts and AWS Solutions Architect certification,
                             I combine creative thinking with technical expertise to deliver innovative solutions.
                         </p>
                     </div>
-                    
+
                     <div class="credentials">
                         <h3>Credentials & Education</h3>
                         <ul>
@@ -117,7 +121,7 @@
                             </div>
                         </div>
                         <p class="project-description">
-                            This portfolio website demonstrates modern cloud architecture and Infrastructure as Code practices. 
+                            This portfolio website demonstrates modern cloud architecture and Infrastructure as Code practices.
                             Built as a static site with global CDN distribution, SSL/TLS security, and automated DNS management.
                         </p>
                         <div class="project-tech">
@@ -132,6 +136,28 @@
 
                     <div class="project-card">
                         <div class="project-header">
+                            <h3>Forged Ahead E-Shop</h3>
+                            <div class="project-links">
+                                <a href="https://forged-ahead.com" target="_blank" rel="noopener noreferrer" class="project-link">Live
+                                    Site</a>
+                            </div>
+                        </div>
+                        <p class="project-description">
+                            A multi-tenant e-commerce platform built for makers. Designed to support independent shops,
+                            shared infrastructure, and scalable operations across tenants.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Laravel</span>
+                            <span class="tech-tag">AWS RDS</span>
+                            <span class="tech-tag">AWS ECS</span>
+                            <span class="tech-tag">Terraform</span>
+                            <span class="tech-tag">AWS Secrets Manager</span>
+                            <span class="tech-tag">Multi-tenant</span>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-header">
                             <h3>Suspect Everyone</h3>
                             <div class="project-links">
                                 <a  href="https://suspect-everyone.greenewebdev.net"
@@ -141,8 +167,8 @@
                             </div>
                         </div>
                         <p class="project-description">
-                            A strategic card game that allows players to take on the role of either a detective 
-                            hunting for a killer, or the killer trying to avoid detection. Features real-time 
+                            A strategic card game that allows players to take on the role of either a detective
+                            hunting for a killer, or the killer trying to avoid detection. Features real-time
                             gameplay and interactive card mechanics.
                         </p>
                         <div class="project-tech">
@@ -154,13 +180,13 @@
                             <span class="tech-tag">ACM</span>
                         </div>
                     </div>
-                    
+
                     <div class="project-card coming-soon">
                         <div class="project-header">
                             <h3>More Projects Coming Soon</h3>
                         </div>
                         <p class="project-description">
-                            Additional web applications and cloud solutions will be showcased here as they are completed. 
+                            Additional web applications and cloud solutions will be showcased here as they are completed.
                             Each project demonstrates different aspects of full-stack development and AWS architecture.
                         </p>
                         <div class="project-tech">
@@ -174,13 +200,28 @@
             </div>
         </section>
 
+        <section id="craft" class="gallery-section">
+            <div class="container">
+                <h2 class="section-title">Craft & Design</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-card">
+                        <div>
+                            <h3>Woodworking Studio</h3>
+                            <p>Furniture builds, custom joinery, and shop process shots.</p>
+                        </div>
+                        <a class="project-link" href="/woodworking.html">Explore Woodworking</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <section id="contact" class="contact-section">
             <div class="container">
                 <h2 class="section-title">Get In Touch</h2>
                 <div class="contact-content">
                     <p>
-                        I'm always interested in new opportunities, collaborations, and challenging projects. 
-                        Whether you need cloud architecture consulting, full-stack development, or want to discuss 
+                        I'm always interested in new opportunities, collaborations, and challenging projects.
+                        Whether you need cloud architecture consulting, full-stack development, or want to discuss
                         innovative solutions, I'd love to hear from you!
                     </p>
                     <div class="contact-links">
@@ -188,10 +229,10 @@
                             <span class="contact-icon">✉️</span>
                             isg1315122@gmail.com
                         </a>
-                        <!-- <a href="https://linkedin.com/in/ian-greene-dev" target="_blank" class="contact-link">
-                            <span class="contact-icon">💼</span>
-                            LinkedIn
-                        </a> -->
+                        <a href="https://www.instagram.com/iangreene624?igsh=MW50bWpvdHcxbjVqaA==" target="_blank" rel="noopener noreferrer" class="contact-link">
+                            <span class="contact-icon">📸</span>
+                            Instagram
+                        </a>
                         <a href="https://github.com/modnar1226" target="_blank" class="contact-link">
                             <span class="contact-icon">🔗</span>
                             GitHub
@@ -204,7 +245,7 @@
 
     <footer>
         <div class="container">
-            <p>&copy; 2025 Ian Greene. All rights reserved.</p>
+            <p>&copy; 2026 Ian Greene. All rights reserved.</p>
             <p class="footer-subtitle">Professional Chef → Software & Cloud Engineer</p>
         </div>
     </footer>
